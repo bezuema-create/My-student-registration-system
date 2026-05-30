@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\BEZA\\Downloads\\slf4j-api-2.0.9.jar",
+        "c:\\Users\\BEZA\\Downloads\\sqlite-jdbc-3.45.2.0.jar"
+    ]
+}
